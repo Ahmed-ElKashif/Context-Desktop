@@ -124,20 +124,20 @@ export const BillingSection = ({ onCheckout }: BillingSectionProps) => {
             </div>
           </div>
           <p className="text-[11px] font-medium text-light-text/70 dark:text-dark-text/70 mb-6 h-8">
-            Up to 3 seats &middot; no card needed
+            No credit card needed
           </p>
 
           <div className="flex-1 border-t border-light-border/50 dark:border-white/5 pt-6">
-            {renderFeature("50 documents / month")}
+            {renderFeature("1 GB Storage / 100,000 tokens")}
             {renderFeature("Full AI summaries + tags")}
             {renderFeature("Cognitive load on every doc")}
             {renderFeature("Visual Cortex OCR")}
             {renderFeature("RAG chat + semantic search")}
-            {renderFeature("30,000 tokens / day")}
             {renderFeature("DeepThinker comparison", "lock", "", true)}
             {renderFeature("AI folder organizer", "lock", "", true)}
             {renderFeature("Synthesizer", "lock", "", true)}
-            {renderFeature("ZIP export", "lock", "", true)}
+            {renderFeature("Desktop Direct Local Export", "lock", "", true)}
+            {renderFeature("Suggested Focus", "lock", "", true)}
           </div>
 
           <button
@@ -187,20 +187,18 @@ export const BillingSection = ({ onCheckout }: BillingSectionProps) => {
             </div>
           </div>
           <p className="text-[11px] font-medium text-light-text/70 dark:text-dark-text/70 mb-6 h-8">
-            1 seat &middot;{" "}
-            {billingCycle === "annual" ? "billed annually" : "billed monthly"}
+            {billingCycle === "annual" ? "Billed annually" : "Billed monthly"}
           </p>
 
           <div className="flex-1 border-t border-light-primary/20 dark:border-dark-primary/20 pt-6">
-            {renderFeature("500 documents / month")}
+            {renderFeature("5 GB Storage (up to 7 GB with add-ons)")}
             {renderFeature("Everything in Sandbox")}
-            {renderFeature("150,000 tokens / day")}
+            {renderFeature("500,000 base tokens / mo")}
             {renderFeature("DeepThinker comparison")}
             {renderFeature("AI folder organizer")}
             {renderFeature("Document synthesizer")}
-            {renderFeature("ZIP export of organized folders")}
-            {renderFeature("Admin panel + CSV export")}
-            {renderFeature("Usage analytics dashboard")}
+            {renderFeature("Desktop Direct Local Export")}
+            {renderFeature("Suggested Focus")}
             {renderFeature("Pay-per-use overage available")}
           </div>
 
@@ -251,21 +249,16 @@ export const BillingSection = ({ onCheckout }: BillingSectionProps) => {
             </div>
           </div>
           <p className="text-[11px] font-medium text-light-text/70 dark:text-dark-text/70 mb-6 h-8">
-            Up to 5 seats &middot;{" "}
-            {billingCycle === "annual" ? "billed annually" : "billed monthly"}
+            {billingCycle === "annual" ? "Billed annually" : "Billed monthly"}
           </p>
 
           <div className="flex-1 border-t border-light-border/50 dark:border-white/5 pt-6">
-            {renderFeature("Unlimited documents")}
+            {renderFeature("10 GB Storage (up to 13 GB with add-ons)")}
             {renderFeature("Everything in Startup")}
-            {renderFeature("450,000 tokens / day")}
-            {renderFeature("Custom persona fine-tuning")}
-            {renderFeature("Priority AI processing queue")}
-            {renderFeature("Isolated tenant namespace")}
-            {renderFeature("SLA: 99.5% uptime")}
-            {renderFeature("Dedicated account manager")}
-            {renderFeature("Onboarding session (3 hrs)")}
-            {renderFeature("Lower overage rates (-30%)")}
+            {renderFeature("1,500,000 base tokens / mo")}
+            {renderFeature("Lower token overage rate (100 EGP / 100k)")}
+            {renderFeature("Lower storage overage rate (100 EGP / GB)")}
+            {renderFeature("Up to 5 overage token blocks")}
           </div>
 
           <button
@@ -305,20 +298,14 @@ export const BillingSection = ({ onCheckout }: BillingSectionProps) => {
             </span>
           </div>
           <p className="text-[11px] font-medium text-light-text/70 dark:text-dark-text/70 mb-6 h-8">
-            Revenue share or flat licence
+            Custom pricing & licensing
           </p>
 
           <div className="flex-1 border-t border-light-border/50 dark:border-white/5 pt-6">
             {renderFeature("Everything in Growth")}
-            {renderFeature("Full white-label UI")}
-            {renderFeature("REST API for all AI services")}
-            {renderFeature("Custom token budget per user")}
-            {renderFeature("Dedicated infra environment")}
-            {renderFeature("Co-marketing in Egypt")}
-            {renderFeature("Source code escrow option")}
-            {renderFeature("Joint GTM planning")}
-            {renderFeature("NDA + MSA provided")}
-            {renderFeature("Negotiated overage caps")}
+            {renderFeature("Custom token & storage budget")}
+            {renderFeature("Custom pricing & billing terms")}
+            {renderFeature("NDA + MSA options")}
           </div>
 
           <button
